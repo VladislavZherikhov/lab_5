@@ -1,6 +1,7 @@
 """Simple Student Portal Application"""
 
-
+def logout(username):
+    print(f"User {username} logged out.")
 
 def main():
     print("Student Portal System")
